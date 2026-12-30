@@ -46,7 +46,7 @@ The Streamlit page is configured with a title ("Peek-a-Chat"), an icon (🔍💬
 3. Run the application: `streamlit run peek_a_chat.py`
 
 **Update:**
-Unfortunately, due to limitations with the Streamlit deployment, it is not possible to deploy with the Pyperclip dependency. However, an alternative web version written in JavaScript is available and can be accessed at [https://anxkhn.xyz/Peek-a-Chat/](https://anxkhn.xyz/Peek-a-Chat/). The Streamlit version can still be run locally.
+Unfortunately, due to limitations with the Streamlit deployment, it is not possible to deploy with the Pyperclip dependency. However, an alternative web version written in JavaScript is available. The Streamlit version can still be run locally.
 
 
 ## Author
